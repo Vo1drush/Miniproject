@@ -1,0 +1,1 @@
+59 23 31 5,12 * /bin/bash /path/to/project/generate_pdf.sh
