@@ -28,7 +28,7 @@ class Result {
 
   getGrade(): string {
     const pct = this.getPercentage();
-    if (pct >= 90) return "O";
+    if (pct >= 95) return "O";
     if (pct >= 80) return "A+";
     if (pct >= 70) return "A";
     if (pct >= 60) return "B";
